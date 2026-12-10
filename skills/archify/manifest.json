@@ -1,0 +1,8 @@
+{
+  "name": "archify",
+  "version": "1.0.0",
+  "description": "将代码库、技术方案或数据流编译为可验证、可交互的独立 HTML/SVG 架构图（受 tt-a1i/archify 启发，基于 Typed JSON IR 流水线）。",
+  "author": "crackhopper",
+  "tags": ["archify", "architecture", "diagram", "svg", "html", "visualization"],
+  "upstream": "https://github.com/tt-a1i/archify"
+}

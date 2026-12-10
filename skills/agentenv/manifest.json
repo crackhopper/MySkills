@@ -1,0 +1,7 @@
+{
+  "name": "agentenv",
+  "version": "1.0.0",
+  "description": "指导 AI Agent 操作 AgentEnv 平台能力：工作空间/目录管理、Skills 分发、AI Relay 模型中继与 Netstack 隧道代理。",
+  "author": "crackhopper",
+  "tags": ["agentenv", "workspace", "airelay", "netstack", "skills", "cli"]
+}
