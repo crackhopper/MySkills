@@ -1,0 +1,5 @@
+{
+  "description": "Launch the interactive web dashboard to visualize a codebase's knowledge graph",
+  "name": "understand-dashboard",
+  "version": "1.0.0"
+}
