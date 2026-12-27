@@ -1,0 +1,5 @@
+{
+  "description": "Review a diff for over-engineering. Finds what to delete: reinvented stdlib, needless deps, speculative abstractions. One line per finding.",
+  "name": "ponytail-review",
+  "version": "1.0.0"
+}
